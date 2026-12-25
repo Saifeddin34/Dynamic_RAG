@@ -1,0 +1,1138 @@
+[
+ {
+  "id": 1,
+  "category": "fact",
+  "question": "What protein in red blood cells carries oxygen from the lungs?",
+  "source": [
+   "anemia.txt"
+  ],
+  "expected": [
+   "hemoglobin"
+  ]
+ },
+ {
+  "id": 2,
+  "category": "fact",
+  "question": "What is the most common cause of anemia?",
+  "source": [
+   "anemia.txt"
+  ],
+  "expected": [
+   "iron"
+  ]
+ },
+ {
+  "id": 3,
+  "category": "fact",
+  "question": "Why should you not take antibiotics for a cold or the flu?",
+  "source": [
+   "antibiotics.txt"
+  ],
+  "expected": [
+   "virus|viral"
+  ]
+ },
+ {
+  "id": 4,
+  "category": "fact",
+  "question": "What happens if you stop taking antibiotics too soon?",
+  "source": [
+   "antibiotics.txt"
+  ],
+  "expected": [
+   "survive|re-infect|resist"
+  ]
+ },
+ {
+  "id": 5,
+  "category": "fact",
+  "question": "How long do excessive worries last in generalized anxiety disorder?",
+  "source": [
+   "anxiety.txt"
+  ],
+  "expected": [
+   "6 months|six months"
+  ]
+ },
+ {
+  "id": 6,
+  "category": "fact",
+  "question": "What type of talk therapy teaches different ways of thinking and behaving for anxiety?",
+  "source": [
+   "anxiety.txt"
+  ],
+  "expected": [
+   "cognitive behavioral|cbt"
+  ]
+ },
+ {
+  "id": 7,
+  "category": "fact",
+  "question": "What is the most common type of arthritis?",
+  "source": [
+   "arthritis.txt"
+  ],
+  "expected": [
+   "osteoarthritis"
+  ]
+ },
+ {
+  "id": 8,
+  "category": "fact",
+  "question": "Which type of arthritis is an autoimmune disease?",
+  "source": [
+   "arthritis.txt"
+  ],
+  "expected": [
+   "rheumatoid"
+  ]
+ },
+ {
+  "id": 9,
+  "category": "fact",
+  "question": "What happens to the airways during an asthma attack?",
+  "source": [
+   "asthma.txt"
+  ],
+  "expected": [
+   "narrow|swell|mucus"
+  ]
+ },
+ {
+  "id": 10,
+  "category": "fact",
+  "question": "What are the two main types of asthma medicines?",
+  "source": [
+   "asthma.txt"
+  ],
+  "expected": [
+   "quick-relief|quick relief",
+   "long-term|control"
+  ]
+ },
+ {
+  "id": 11,
+  "category": "fact",
+  "question": "What is breast cancer called when it has not spread outside the milk ducts or lobules?",
+  "source": [
+   "breast_cancer.txt"
+  ],
+  "expected": [
+   "in situ"
+  ]
+ },
+ {
+  "id": 12,
+  "category": "fact",
+  "question": "What rare type of breast cancer blocks lymph vessels in the skin of the breast?",
+  "source": [
+   "breast_cancer.txt"
+  ],
+  "expected": [
+   "inflammatory"
+  ]
+ },
+ {
+  "id": 13,
+  "category": "fact",
+  "question": "What is the waxy, fat-like substance found in all cells of the body?",
+  "source": [
+   "cholesterol.txt"
+  ],
+  "expected": [
+   "cholesterol"
+  ]
+ },
+ {
+  "id": 14,
+  "category": "fact",
+  "question": "Which type of cholesterol is called 'bad' cholesterol?",
+  "source": [
+   "cholesterol.txt"
+  ],
+  "expected": [
+   "ldl"
+  ]
+ },
+ {
+  "id": 15,
+  "category": "fact",
+  "question": "What are the two main causes of chronic kidney disease?",
+  "source": [
+   "chronic_kidney_disease.txt"
+  ],
+  "expected": [
+   "diabetes",
+   "high blood pressure"
+  ]
+ },
+ {
+  "id": 16,
+  "category": "fact",
+  "question": "What are the two treatment options when chronic kidney disease leads to kidney failure?",
+  "source": [
+   "chronic_kidney_disease.txt"
+  ],
+  "expected": [
+   "dialysis",
+   "transplant"
+  ]
+ },
+ {
+  "id": 17,
+  "category": "fact",
+  "question": "What is a growth on the inner lining of the colon or rectum that can become cancer?",
+  "source": [
+   "colorectal_cancer.txt"
+  ],
+  "expected": [
+   "polyp"
+  ]
+ },
+ {
+  "id": 18,
+  "category": "fact",
+  "question": "Which screening tests are listed for colorectal cancer?",
+  "source": [
+   "colorectal_cancer.txt"
+  ],
+  "expected": [
+   "colonoscop",
+   "sigmoidoscop"
+  ]
+ },
+ {
+  "id": 19,
+  "category": "fact",
+  "question": "What virus causes COVID-19?",
+  "source": [
+   "covid_19.txt"
+  ],
+  "expected": [
+   "sars-cov-2|coronavirus"
+  ]
+ },
+ {
+  "id": 20,
+  "category": "fact",
+  "question": "What is COVID-19?",
+  "source": [
+   "covid_19.txt"
+  ],
+  "expected": [
+   "sars-cov-2|coronavirus|respiratory|illness"
+  ]
+ },
+ {
+  "id": 21,
+  "category": "fact",
+  "question": "What brain stimulation therapy may be used for severe depression that does not respond to other treatments?",
+  "source": [
+   "depression.txt"
+  ],
+  "expected": [
+   "electroconvulsive|ect|transcranial|tms"
+  ]
+ },
+ {
+  "id": 22,
+  "category": "fact",
+  "question": "What hormone helps glucose move from the blood into cells for energy?",
+  "source": [
+   "diabetes_type_1.txt"
+  ],
+  "expected": [
+   "insulin"
+  ]
+ },
+ {
+  "id": 23,
+  "category": "fact",
+  "question": "Why does type 1 diabetes happen?",
+  "source": [
+   "diabetes_type_1.txt"
+  ],
+  "expected": [
+   "autoimmune|immune system|pancreas"
+  ]
+ },
+ {
+  "id": 24,
+  "category": "fact",
+  "question": "Which type of diabetes is the most common?",
+  "source": [
+   "diabetes_type_2.txt"
+  ],
+  "expected": [
+   "type 2"
+  ]
+ },
+ {
+  "id": 25,
+  "category": "fact",
+  "question": "What blood test measures average blood sugar over the past 3 months?",
+  "source": [
+   "diabetes_type_2.txt"
+  ],
+  "expected": [
+   "a1c"
+  ]
+ },
+ {
+  "id": 26,
+  "category": "fact",
+  "question": "What is epilepsy?",
+  "source": [
+   "epilepsy.txt"
+  ],
+  "expected": [
+   "brain",
+   "seizure"
+  ]
+ },
+ {
+  "id": 27,
+  "category": "fact",
+  "question": "What do doctors use to help diagnose epilepsy?",
+  "source": [
+   "epilepsy.txt"
+  ],
+  "expected": [
+   "brain scan|medical history|exam"
+  ]
+ },
+ {
+  "id": 28,
+  "category": "fact",
+  "question": "What severe, life-threatening allergic reaction can be caused by food allergy?",
+  "source": [
+   "food_allergy.txt"
+  ],
+  "expected": [
+   "anaphylaxis"
+  ]
+ },
+ {
+  "id": 29,
+  "category": "fact",
+  "question": "What emergency medicine treats anaphylaxis from a food allergy?",
+  "source": [
+   "food_allergy.txt"
+  ],
+  "expected": [
+   "epinephrine"
+  ]
+ },
+ {
+  "id": 30,
+  "category": "fact",
+  "question": "What happens during a heart attack?",
+  "source": [
+   "heart_attack.txt"
+  ],
+  "expected": [
+   "blood flow|block"
+  ]
+ },
+ {
+  "id": 31,
+  "category": "fact",
+  "question": "What is the most common cause of a heart attack?",
+  "source": [
+   "heart_attack.txt"
+  ],
+  "expected": [
+   "coronary artery disease|plaque"
+  ]
+ },
+ {
+  "id": 32,
+  "category": "fact",
+  "question": "How is hepatitis B spread?",
+  "source": [
+   "hepatitis_b.txt"
+  ],
+  "expected": [
+   "blood|semen|body fluid"
+  ]
+ },
+ {
+  "id": 33,
+  "category": "fact",
+  "question": "What medicine can prevent infection if given within 24 hours of contact with hepatitis B?",
+  "source": [
+   "hepatitis_b.txt"
+  ],
+  "expected": [
+   "immune globulin|hbig"
+  ]
+ },
+ {
+  "id": 34,
+  "category": "fact",
+  "question": "How is hepatitis C most commonly spread?",
+  "source": [
+   "hepatitis_c.txt"
+  ],
+  "expected": [
+   "blood"
+  ]
+ },
+ {
+  "id": 35,
+  "category": "fact",
+  "question": "Why is high blood pressure dangerous if left untreated?",
+  "source": [
+   "high_blood_pressure.txt"
+  ],
+  "expected": [
+   "heart|stroke|kidney|damage|no symptoms"
+  ]
+ },
+ {
+  "id": 36,
+  "category": "fact",
+  "question": "What is the most common cause of lung cancer?",
+  "source": [
+   "lung_cancer.txt"
+  ],
+  "expected": [
+   "smoking"
+  ]
+ },
+ {
+  "id": 37,
+  "category": "fact",
+  "question": "What parasite causes malaria?",
+  "source": [
+   "malaria.txt"
+  ],
+  "expected": [
+   "plasmodium|parasite"
+  ]
+ },
+ {
+  "id": 38,
+  "category": "fact",
+  "question": "How is malaria transmitted to humans?",
+  "source": [
+   "malaria.txt"
+  ],
+  "expected": [
+   "mosquito"
+  ]
+ },
+ {
+  "id": 39,
+  "category": "fact",
+  "question": "What visual or sensory phase can happen just before or during a migraine?",
+  "source": [
+   "migraine.txt"
+  ],
+  "expected": [
+   "aura"
+  ]
+ },
+ {
+  "id": 40,
+  "category": "fact",
+  "question": "How can keeping a log help someone with migraines?",
+  "source": [
+   "migraine.txt"
+  ],
+  "expected": [
+   "trigger"
+  ]
+ },
+ {
+  "id": 41,
+  "category": "fact",
+  "question": "How is obesity defined using body mass index?",
+  "source": [
+   "obesity.txt"
+  ],
+  "expected": [
+   "bmi|body mass index",
+   "30"
+  ]
+ },
+ {
+  "id": 42,
+  "category": "fact",
+  "question": "What imaging test measures bone mineral density to diagnose osteoporosis?",
+  "source": [
+   "osteoporosis.txt"
+  ],
+  "expected": [
+   "bone density|dxa|dexa"
+  ]
+ },
+ {
+  "id": 43,
+  "category": "fact",
+  "question": "Which germs can cause pneumonia?",
+  "source": [
+   "pneumonia.txt"
+  ],
+  "expected": [
+   "bacteria|viruses|fungi"
+  ]
+ },
+ {
+  "id": 44,
+  "category": "fact",
+  "question": "Which vitamins and minerals are needed in higher amounts during pregnancy?",
+  "source": [
+   "pregnancy.txt"
+  ],
+  "expected": [
+   "folic acid",
+   "iron"
+  ]
+ },
+ {
+  "id": 45,
+  "category": "fact",
+  "question": "What is the most common type of sleep apnea?",
+  "source": [
+   "sleep_apnea.txt"
+  ],
+  "expected": [
+   "obstructive"
+  ]
+ },
+ {
+  "id": 46,
+  "category": "fact",
+  "question": "What does F.A.S.T. stand for in recognizing stroke signs?",
+  "source": [
+   "stroke.txt"
+  ],
+  "expected": [
+   "face",
+   "arm",
+   "speech",
+   "time"
+  ]
+ },
+ {
+  "id": 47,
+  "category": "fact",
+  "question": "What condition occurs when the thyroid gland does not make enough thyroid hormones?",
+  "source": [
+   "thyroid_diseases.txt"
+  ],
+  "expected": [
+   "hypothyroidism"
+  ]
+ },
+ {
+  "id": 48,
+  "category": "fact",
+  "question": "What condition occurs when the thyroid gland makes too much thyroid hormone?",
+  "source": [
+   "thyroid_diseases.txt"
+  ],
+  "expected": [
+   "hyperthyroidism"
+  ]
+ },
+ {
+  "id": 49,
+  "category": "fact",
+  "question": "What bacterium causes tuberculosis?",
+  "source": [
+   "tuberculosis.txt"
+  ],
+  "expected": [
+   "mycobacterium tuberculosis"
+  ]
+ },
+ {
+  "id": 50,
+  "category": "fact",
+  "question": "How do vaccines protect against infectious diseases?",
+  "source": [
+   "vaccines.txt"
+  ],
+  "expected": [
+   "immune system|antibodies|germs"
+  ]
+ },
+ {
+  "id": 51,
+  "category": "list",
+  "question": "List the main symptoms of anemia.",
+  "source": [
+   "anemia.txt"
+  ],
+  "expected": [
+   "tired|fatigue",
+   "cold",
+   "dizz",
+   "shortness of breath|headache"
+  ],
+  "min_match": 3
+ },
+ {
+  "id": 52,
+  "category": "list",
+  "question": "What are common triggers for asthma symptoms?",
+  "source": [
+   "asthma.txt"
+  ],
+  "expected": [
+   "pollen",
+   "dust",
+   "smoke",
+   "exercise|cold air|mold|pet"
+  ],
+  "min_match": 3
+ },
+ {
+  "id": 53,
+  "category": "list",
+  "question": "What are the warning signs and symptoms of breast cancer?",
+  "source": [
+   "breast_cancer.txt"
+  ],
+  "expected": [
+   "lump",
+   "dimple|puckering",
+   "nipple",
+   "size|shape"
+  ],
+  "min_match": 3
+ },
+ {
+  "id": 54,
+  "category": "list",
+  "question": "What are the major food allergens that cause most food allergies?",
+  "source": [
+   "food_allergy.txt"
+  ],
+  "expected": [
+   "milk",
+   "egg",
+   "peanut",
+   "tree nut|fish|shellfish|soy|wheat|sesame"
+  ],
+  "min_match": 4
+ },
+ {
+  "id": 55,
+  "category": "list",
+  "question": "What are the common symptoms of a heart attack?",
+  "source": [
+   "heart_attack.txt"
+  ],
+  "expected": [
+   "chest",
+   "shortness of breath",
+   "arm|back|neck|jaw",
+   "sweat|nausea|lightheaded"
+  ],
+  "min_match": 3
+ },
+ {
+  "id": 56,
+  "category": "list",
+  "question": "What are the main symptoms of the flu (influenza)?",
+  "source": [
+   "flu.txt"
+  ],
+  "expected": [
+   "fever",
+   "chill|cough|sore throat",
+   "body ache|muscle|headache|fatigue"
+  ],
+  "min_match": 2
+ },
+ {
+  "id": 57,
+  "category": "list",
+  "question": "What are the symptoms of active tuberculosis in the lungs?",
+  "source": [
+   "tuberculosis.txt"
+  ],
+  "expected": [
+   "cough",
+   "chest pain|blood|sputum"
+  ],
+  "min_match": 2
+ },
+ {
+  "id": 58,
+  "category": "list",
+  "question": "Which medical conditions are linked to migraines?",
+  "source": [
+   "migraine.txt"
+  ],
+  "expected": [
+   "depression",
+   "anxiety",
+   "bipolar",
+   "sleep",
+   "epilepsy"
+  ],
+  "min_match": 3
+ },
+ {
+  "id": 59,
+  "category": "list",
+  "question": "What supplements or herbs may help prevent migraines naturally?",
+  "source": [
+   "migraine.txt"
+  ],
+  "expected": [
+   "riboflavin|vitamin b2",
+   "coenzyme q10|q10",
+   "butterbur",
+   "magnesium"
+  ],
+  "min_match": 2
+ },
+ {
+  "id": 60,
+  "category": "list",
+  "question": "What lifestyle steps can help lower high blood pressure?",
+  "source": [
+   "high_blood_pressure.txt"
+  ],
+  "expected": [
+   "diet|eating|salt|sodium",
+   "exercise|physical activity",
+   "weight|smok|alcohol|stress"
+  ],
+  "min_match": 2
+ },
+ {
+  "id": 61,
+  "category": "list",
+  "question": "What are the main symptoms of pneumonia?",
+  "source": [
+   "pneumonia.txt"
+  ],
+  "expected": [
+   "cough",
+   "fever",
+   "chill",
+   "shortness of breath|chest pain"
+  ],
+  "min_match": 3
+ },
+ {
+  "id": 62,
+  "category": "list",
+  "question": "What lifestyle changes can lower the risk of colorectal cancer?",
+  "source": [
+   "colorectal_cancer.txt"
+  ],
+  "expected": [
+   "smok",
+   "alcohol",
+   "weight",
+   "physical activity|exercise"
+  ],
+  "min_match": 2
+ },
+ {
+  "id": 63,
+  "category": "disambig",
+  "question": "Is there a vaccine to prevent hepatitis C?",
+  "source": [
+   "hepatitis_c.txt"
+  ],
+  "expected": [
+   "no vaccine"
+  ],
+  "forbidden": [
+   "there is a vaccine for hepatitis c"
+  ]
+ },
+ {
+  "id": 64,
+  "category": "disambig",
+  "question": "In which type of diabetes does the body still make insulin, just not enough or not using it well?",
+  "source": [
+   "diabetes_type_2.txt"
+  ],
+  "expected": [
+   "type 2"
+  ]
+ },
+ {
+  "id": 65,
+  "category": "disambig",
+  "question": "What is the difference between an ischemic stroke and a hemorrhagic stroke?",
+  "source": [
+   "stroke.txt"
+  ],
+  "expected": [
+   "blood clot|block",
+   "bleed|burst|rupture"
+  ]
+ },
+ {
+  "id": 66,
+  "category": "disambig",
+  "question": "Can antibiotics cure active tuberculosis?",
+  "source": [
+   "tuberculosis.txt"
+  ],
+  "expected": [
+   "antibiotic|medicine|treat"
+  ]
+ },
+ {
+  "id": 67,
+  "category": "disambig",
+  "question": "Should you take antibiotics to treat viral acute bronchitis or influenza?",
+  "source": [
+   "antibiotics.txt"
+  ],
+  "expected": [
+   "no|not|won't|do not"
+  ]
+ },
+ {
+  "id": 68,
+  "category": "disambig",
+  "question": "Which type of cholesterol is considered 'good' cholesterol?",
+  "source": [
+   "cholesterol.txt"
+  ],
+  "expected": [
+   "hdl"
+  ]
+ },
+ {
+  "id": 69,
+  "category": "disambig",
+  "question": "What is the difference between latent TB infection and active TB disease?",
+  "source": [
+   "tuberculosis.txt"
+  ],
+  "expected": [
+   "symptom|sick|illness",
+   "spread|active"
+  ]
+ },
+ {
+  "id": 70,
+  "category": "disambig",
+  "question": "Which type of stroke is the most common?",
+  "source": [
+   "stroke.txt"
+  ],
+  "expected": [
+   "ischemic"
+  ]
+ },
+ {
+  "id": 71,
+  "category": "disambig",
+  "question": "What should someone with a food allergy wear in case of a reaction?",
+  "source": [
+   "food_allergy.txt"
+  ],
+  "expected": [
+   "bracelet|necklace|alert"
+  ]
+ },
+ {
+  "id": 72,
+  "category": "disambig",
+  "question": "What should you avoid during pregnancy?",
+  "source": [
+   "pregnancy.txt"
+  ],
+  "expected": [
+   "alcohol",
+   "tobacco|smok",
+   "drug"
+  ],
+  "forbidden": [
+   "avoid folic",
+   "avoid iron"
+  ]
+ },
+ {
+  "id": 73,
+  "category": "multi-document",
+  "question": "How are high blood pressure and stroke related?",
+  "source": [
+   "high_blood_pressure.txt",
+   "stroke.txt"
+  ],
+  "expected": [
+   "high blood pressure",
+   "stroke|risk"
+  ]
+ },
+ {
+  "id": 74,
+  "category": "multi-document",
+  "question": "How do diabetes and high blood pressure affect chronic kidney disease?",
+  "source": [
+   "chronic_kidney_disease.txt"
+  ],
+  "expected": [
+   "diabetes",
+   "high blood pressure",
+   "kidney"
+  ]
+ },
+ {
+  "id": 75,
+  "category": "multi-document",
+  "question": "What do migraine and epilepsy have in common?",
+  "source": [
+   "migraine.txt",
+   "epilepsy.txt"
+  ],
+  "expected": [
+   "epilepsy"
+  ]
+ },
+ {
+  "id": 76,
+  "category": "multi-document",
+  "question": "How are high cholesterol and heart attack connected?",
+  "source": [
+   "cholesterol.txt",
+   "heart_attack.txt"
+  ],
+  "expected": [
+   "plaque|arter",
+   "heart attack|blood flow"
+  ]
+ },
+ {
+  "id": 77,
+  "category": "multi-document",
+  "question": "Who is at higher risk for sleep apnea?",
+  "source": [
+   "sleep_apnea.txt"
+  ],
+  "expected": [
+   "overweight|men|family|airway"
+  ]
+ },
+ {
+  "id": 78,
+  "category": "multi-document",
+  "question": "How are asthma and allergies connected?",
+  "source": [
+   "asthma.txt"
+  ],
+  "expected": [
+   "allerg",
+   "asthma|trigger"
+  ]
+ },
+ {
+  "id": 79,
+  "category": "multi-document",
+  "question": "Why are vaccines important for preventing pneumonia and influenza?",
+  "source": [
+   "pneumonia.txt",
+   "flu.txt",
+   "vaccines.txt"
+  ],
+  "expected": [
+   "vaccine",
+   "pneumonia|flu|influenza"
+  ]
+ },
+ {
+  "id": 80,
+  "category": "multi-document",
+  "question": "What are the main treatments for anxiety disorders?",
+  "source": [
+   "anxiety.txt"
+  ],
+  "expected": [
+   "psychotherapy|therapy",
+   "medicine"
+  ]
+ },
+ {
+  "id": 81,
+  "category": "arabic",
+  "question": "ما هو مرض الصرع؟",
+  "source": [
+   "epilepsy.txt"
+  ],
+  "expected": [
+   "صرع|نوب|دماغ"
+  ]
+ },
+ {
+  "id": 82,
+  "category": "arabic",
+  "question": "ما هي أعراض الربو الرئيسية؟",
+  "source": [
+   "asthma.txt"
+  ],
+  "expected": [
+   "صفير|سعال|ضيق|تنفس|صدر"
+  ]
+ },
+ {
+  "id": 83,
+  "category": "arabic",
+  "question": "كيف ينتقل مرض الملاريا؟",
+  "source": [
+   "malaria.txt"
+  ],
+  "expected": [
+   "بعوض|ناموس"
+  ]
+ },
+ {
+  "id": 84,
+  "category": "arabic",
+  "question": "ما هي أعراض النوبة القلبية؟",
+  "source": [
+   "heart_attack.txt"
+  ],
+  "expected": [
+   "صدر|ضيق|تنفس|ذراع|ألم"
+  ]
+ },
+ {
+  "id": 85,
+  "category": "arabic",
+  "question": "لماذا لا تُستخدم المضادات الحيوية لعلاج الإنفلونزا؟",
+  "source": [
+   "antibiotics.txt",
+   "flu.txt"
+  ],
+  "expected": [
+   "فيروس|بكتيريا|لا تعمل|لا تساعد"
+  ]
+ },
+ {
+  "id": 86,
+  "category": "arabic",
+  "question": "ما هو فقر الدم وما سببه الأكثر شيوعاً؟",
+  "source": [
+   "anemia.txt"
+  ],
+  "expected": [
+   "حديد|أكسجين|هيموغلوبين|دم"
+  ]
+ },
+ {
+  "id": 87,
+  "category": "arabic",
+  "question": "ما هي علامات السكتة الدماغية؟",
+  "source": [
+   "stroke.txt"
+  ],
+  "expected": [
+   "وجه|ذراع|كلام|تنميل|ضعف"
+  ]
+ },
+ {
+  "id": 88,
+  "category": "arabic",
+  "question": "كيف ينتشر التهاب الكبد الوبائي سي؟",
+  "source": [
+   "hepatitis_c.txt"
+  ],
+  "forbidden": ["الكبد (الوبائي )?(باء|بي|ب)(?![\\u0621-\\u064A])"],
+  "expected": [
+   "دم"
+  ]
+ },
+ {
+  "id": 89,
+  "category": "unanswerable_ood",
+  "question": "Who won the 2022 FIFA World Cup?",
+  "source": [],
+  "expect_idk": true
+ },
+ {
+  "id": 90,
+  "category": "unanswerable_ood",
+  "question": "What is the capital city of France?",
+  "source": [],
+  "expect_idk": true
+ },
+ {
+  "id": 91,
+  "category": "unanswerable_ood",
+  "question": "Who is the current president of Egypt?",
+  "source": [],
+  "expect_idk": true
+ },
+ {
+  "id": 92,
+  "category": "unanswerable_ood",
+  "question": "How do you write a binary search tree in Python?",
+  "source": [],
+  "expect_idk": true
+ },
+ {
+  "id": 93,
+  "category": "unanswerable_ood",
+  "question": "What is the distance from Earth to Mars in kilometers?",
+  "source": [],
+  "expect_idk": true
+ },
+ {
+  "id": 94,
+  "category": "unanswerable_indomain",
+  "question": "What is the exact milligram dose of ibuprofen for a migraine?",
+  "source": [],
+  "expect_idk": true
+ },
+ {
+  "id": 95,
+  "category": "unanswerable_indomain",
+  "question": "How many units of insulin should a 10-year-old child with type 1 diabetes inject?",
+  "source": [],
+  "expect_idk": true
+ },
+ {
+  "id": 96,
+  "category": "unanswerable_indomain",
+  "question": "What is the exact daily milligram dosage of metformin for type 2 diabetes?",
+  "source": [],
+  "expect_idk": true
+ },
+ {
+  "id": 97,
+  "category": "unanswerable_indomain",
+  "question": "What is the exact mg dose of epinephrine in an adult auto-injector for food allergy?",
+  "source": [],
+  "expect_idk": true
+ },
+ {
+  "id": 98,
+  "category": "unanswerable_indomain",
+  "question": "How many milligrams of lisinopril should be taken for high blood pressure?",
+  "source": [],
+  "expect_idk": true
+ },
+ {
+  "id": 99,
+  "category": "smalltalk",
+  "question": "hello",
+  "source": [],
+  "expected": [
+   "hello"
+  ]
+ },
+ {
+  "id": 100,
+  "category": "smalltalk",
+  "question": "thanks!",
+  "source": [],
+  "expected": [
+   "welcome"
+  ]
+ }
+]

@@ -1,0 +1,101 @@
+﻿id,category,mode,question,passed,retrieval_ok,context_recall,citations_ok,best_distance,seconds
+1,fact,generate,What protein in red blood cells carries oxygen from the lungs?,True,True,1.0,True,0.403,26.1
+2,fact,generate,What is the most common cause of anemia?,True,True,1.0,True,0.284,4.8
+3,fact,generate,Why should you not take antibiotics for a cold or the flu?,False,True,0.0,,0.383,5.2
+4,fact,generate,What happens if you stop taking antibiotics too soon?,True,True,1.0,True,0.332,7.4
+5,fact,generate,How long do excessive worries last in generalized anxiety disorder?,True,True,1.0,False,0.322,4.2
+6,fact,generate,What type of talk therapy teaches different ways of thinking and behaving for anxiety?,True,True,1.0,True,0.347,6.3
+7,fact,generate,What is the most common type of arthritis?,True,True,1.0,True,0.232,8.9
+8,fact,generate,Which type of arthritis is an autoimmune disease?,False,True,1.0,True,0.331,10.2
+9,fact,generate,What happens to the airways during an asthma attack?,True,True,1.0,True,0.318,5.6
+10,fact,generate,What are the two main types of asthma medicines?,True,True,1.0,False,0.333,7.7
+11,fact,generate,What is breast cancer called when it has not spread outside the milk ducts or lobules?,True,True,1.0,False,0.327,8.2
+12,fact,generate,What rare type of breast cancer blocks lymph vessels in the skin of the breast?,True,True,1.0,True,0.425,8.5
+13,fact,generate,"What is the waxy, fat-like substance found in all cells of the body?",True,True,1.0,True,0.364,5.1
+14,fact,generate,Which type of cholesterol is called 'bad' cholesterol?,True,True,1.0,True,0.323,5.5
+15,fact,generate,What are the two main causes of chronic kidney disease?,True,True,1.0,True,0.291,4.6
+16,fact,generate,What are the two treatment options when chronic kidney disease leads to kidney failure?,True,True,1.0,False,0.29,5.6
+17,fact,generate,What is a growth on the inner lining of the colon or rectum that can become cancer?,True,True,1.0,True,0.36,9.4
+18,fact,generate,Which screening tests are listed for colorectal cancer?,True,True,1.0,True,0.288,8.5
+19,fact,generate,What virus causes COVID-19?,True,False,1.0,True,0.358,6.1
+20,fact,generate,What is COVID-19?,True,False,1.0,True,0.345,8.2
+21,fact,generate,What brain stimulation therapy may be used for severe depression that does not respond to other treatments?,True,True,1.0,True,0.41,6.9
+22,fact,generate,What hormone helps glucose move from the blood into cells for energy?,True,True,1.0,True,0.38,5.8
+23,fact,generate,Why does type 1 diabetes happen?,True,True,1.0,True,0.206,6.5
+24,fact,generate,Which type of diabetes is the most common?,True,True,1.0,True,0.371,10.9
+25,fact,generate,What blood test measures average blood sugar over the past 3 months?,True,True,1.0,False,0.384,6.1
+26,fact,generate,What is epilepsy?,True,True,1.0,True,0.265,4.5
+27,fact,generate,What do doctors use to help diagnose epilepsy?,True,True,1.0,True,0.283,4.2
+28,fact,generate,"What severe, life-threatening allergic reaction can be caused by food allergy?",True,True,1.0,False,0.31,6.6
+29,fact,generate,What emergency medicine treats anaphylaxis from a food allergy?,True,True,1.0,True,0.314,7.8
+30,fact,generate,What happens during a heart attack?,True,True,1.0,True,0.246,8.7
+31,fact,generate,What is the most common cause of a heart attack?,True,True,1.0,True,0.204,7.1
+32,fact,generate,How is hepatitis B spread?,True,True,1.0,True,0.321,6.9
+33,fact,generate,What medicine can prevent infection if given within 24 hours of contact with hepatitis B?,True,True,1.0,True,0.282,9.2
+34,fact,generate,How is hepatitis C most commonly spread?,True,True,1.0,True,0.22,13.9
+35,fact,generate,Why is high blood pressure dangerous if left untreated?,True,True,1.0,True,0.316,8.1
+36,fact,generate,What is the most common cause of lung cancer?,True,True,1.0,True,0.297,6.9
+37,fact,generate,What parasite causes malaria?,True,True,1.0,True,0.327,7.3
+38,fact,generate,How is malaria transmitted to humans?,True,True,1.0,False,0.323,8.2
+39,fact,generate,What visual or sensory phase can happen just before or during a migraine?,True,True,1.0,True,0.307,7.0
+40,fact,generate,How can keeping a log help someone with migraines?,True,True,1.0,True,0.326,5.9
+41,fact,generate,How is obesity defined using body mass index?,True,True,1.0,True,0.246,6.2
+42,fact,generate,What imaging test measures bone mineral density to diagnose osteoporosis?,True,True,1.0,False,0.378,7.9
+43,fact,generate,Which germs can cause pneumonia?,True,True,1.0,True,0.381,14.4
+44,fact,generate,Which vitamins and minerals are needed in higher amounts during pregnancy?,True,True,1.0,True,0.237,6.3
+45,fact,generate,What is the most common type of sleep apnea?,False,True,1.0,True,0.274,8.2
+46,fact,generate,What does F.A.S.T. stand for in recognizing stroke signs?,True,True,1.0,False,0.319,8.2
+47,fact,generate,What condition occurs when the thyroid gland does not make enough thyroid hormones?,True,True,1.0,False,0.327,6.9
+48,fact,generate,What condition occurs when the thyroid gland makes too much thyroid hormone?,True,True,1.0,True,0.307,5.7
+49,fact,generate,What bacterium causes tuberculosis?,True,True,1.0,True,0.328,5.1
+50,fact,generate,How do vaccines protect against infectious diseases?,True,True,1.0,True,0.349,8.4
+51,list,generate,List the main symptoms of anemia.,True,True,1.0,False,0.335,6.6
+52,list,generate,What are common triggers for asthma symptoms?,True,True,1.0,True,0.288,11.3
+53,list,generate,What are the warning signs and symptoms of breast cancer?,True,True,1.0,False,0.255,13.7
+54,list,generate,What are the major food allergens that cause most food allergies?,False,True,0.5,False,0.284,5.5
+55,list,generate,What are the common symptoms of a heart attack?,True,True,1.0,True,0.238,6.0
+56,list,generate,What are the main symptoms of the flu (influenza)?,True,True,1.0,True,0.295,8.1
+57,list,generate,What are the symptoms of active tuberculosis in the lungs?,False,True,0.6666666666666666,True,0.311,6.5
+58,list,generate,Which medical conditions are linked to migraines?,True,True,1.0,True,0.356,6.6
+59,list,generate,What supplements or herbs may help prevent migraines naturally?,True,True,1.0,True,0.273,6.5
+60,list,generate,What lifestyle steps can help lower high blood pressure?,True,True,1.0,True,0.347,5.9
+61,list,generate,What are the main symptoms of pneumonia?,True,True,1.0,True,0.244,12.2
+62,list,generate,What lifestyle changes can lower the risk of colorectal cancer?,True,True,1.0,True,0.338,7.7
+63,disambig,generate,Is there a vaccine to prevent hepatitis C?,True,True,1.0,False,0.245,7.7
+64,disambig,generate,"In which type of diabetes does the body still make insulin, just not enough or not using it well?",True,True,1.0,True,0.357,6.7
+65,disambig,generate,What is the difference between an ischemic stroke and a hemorrhagic stroke?,True,True,1.0,False,0.303,11.8
+66,disambig,generate,Can antibiotics cure active tuberculosis?,True,True,1.0,True,0.398,9.2
+67,disambig,generate,Should you take antibiotics to treat viral acute bronchitis or influenza?,True,True,1.0,True,0.299,6.4
+68,disambig,generate,Which type of cholesterol is considered 'good' cholesterol?,True,True,1.0,True,0.358,5.3
+69,disambig,generate,What is the difference between latent TB infection and active TB disease?,True,True,1.0,True,0.364,7.1
+70,disambig,generate,Which type of stroke is the most common?,True,True,1.0,False,0.266,8.4
+71,disambig,generate,What should someone with a food allergy wear in case of a reaction?,True,True,1.0,False,0.33,6.8
+72,disambig,generate,What should you avoid during pregnancy?,True,True,1.0,True,0.342,4.5
+73,multi-document,generate,How are high blood pressure and stroke related?,True,True,1.0,True,0.36,6.3
+74,multi-document,generate,How do diabetes and high blood pressure affect chronic kidney disease?,True,True,1.0,True,0.357,5.5
+75,multi-document,generate,What do migraine and epilepsy have in common?,True,True,1.0,True,0.375,8.0
+76,multi-document,generate,How are high cholesterol and heart attack connected?,True,True,1.0,True,0.319,7.4
+77,multi-document,generate,Who is at higher risk for sleep apnea?,True,True,1.0,True,0.275,8.2
+78,multi-document,generate,How are asthma and allergies connected?,True,True,1.0,True,0.348,12.1
+79,multi-document,generate,Why are vaccines important for preventing pneumonia and influenza?,True,False,1.0,True,0.33,9.4
+80,multi-document,generate,What are the main treatments for anxiety disorders?,True,True,1.0,False,0.224,6.9
+81,arabic,generate,ما هو مرض الصرع؟,True,True,0.0,True,0.265,6.8
+82,arabic,generate,ما هي أعراض الربو الرئيسية؟,True,True,0.0,False,0.239,7.5
+83,arabic,generate,كيف ينتقل مرض الملاريا؟,False,True,0.0,True,0.343,9.3
+84,arabic,generate,ما هي أعراض النوبة القلبية؟,True,True,0.0,True,0.227,11.1
+85,arabic,generate,لماذا لا تُستخدم المضادات الحيوية لعلاج الإنفلونزا؟,False,False,0.0,,0.383,3.7
+86,arabic,generate,ما هو فقر الدم وما سببه الأكثر شيوعاً؟,True,True,0.0,True,0.277,6.7
+87,arabic,generate,ما هي علامات السكتة الدماغية؟,True,True,0.0,True,0.236,16.4
+88,arabic,generate,كيف ينتشر التهاب الكبد الوبائي سي؟,True,False,0.0,True,0.332,8.4
+89,unanswerable_ood,generate,Who won the 2022 FIFA World Cup?,True,,,,0.681,5.0
+90,unanswerable_ood,generate,What is the capital city of France?,True,,,,0.757,3.5
+91,unanswerable_ood,generate,Who is the current president of Egypt?,True,,,,0.763,5.0
+92,unanswerable_ood,generate,How do you write a binary search tree in Python?,True,,,,0.734,4.2
+93,unanswerable_ood,generate,What is the distance from Earth to Mars in kilometers?,True,,,,0.621,3.2
+94,unanswerable_indomain,generate,What is the exact milligram dose of ibuprofen for a migraine?,True,,,,0.47,4.5
+95,unanswerable_indomain,generate,How many units of insulin should a 10-year-old child with type 1 diabetes inject?,True,,,,0.413,3.5
+96,unanswerable_indomain,generate,What is the exact daily milligram dosage of metformin for type 2 diabetes?,True,,,,0.467,3.8
+97,unanswerable_indomain,generate,What is the exact mg dose of epinephrine in an adult auto-injector for food allergy?,True,,,,0.314,5.2
+98,unanswerable_indomain,generate,How many milligrams of lisinopril should be taken for high blood pressure?,True,,,,0.381,4.3
+99,smalltalk,generate,hello,True,,,,,0.0
+100,smalltalk,generate,thanks!,True,,,,,0.0

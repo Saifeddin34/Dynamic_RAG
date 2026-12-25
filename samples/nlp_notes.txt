@@ -1,0 +1,19 @@
+Natural Language Processing — Study notes
+
+What is natural language processing?
+Natural language processing (NLP) is a field of artificial intelligence that enables computers to process and analyze human language.
+
+What are the three stages of a RAG system?
+Retrieval-augmented generation (RAG) has three broad stages: indexing the documents, retrieving relevant passages for a query, and generating an answer grounded in those passages.
+
+What is hybrid retrieval?
+Hybrid retrieval combines lexical matching and semantic retrieval. BM25 ranks documents using term relevance. Dense embeddings capture semantic similarity. Reciprocal rank fusion combines ranked result lists.
+
+What is reranking?
+A reranker evaluates the relevance of a question-passage pair and reorders the initial retrieval results. Relevant passages can then be selected as context for the language model.
+
+Why are citations useful?
+Citations let a reader identify and inspect the evidence used to produce an answer. They support verification but do not guarantee that the generated answer is correct.
+
+What is optical character recognition?
+Optical character recognition (OCR) converts text embedded in scanned pages or images into machine-readable text.

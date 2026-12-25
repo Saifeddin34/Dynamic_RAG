@@ -1,0 +1,53 @@
+# ترتيب تشغيل الكود
+
+كل الأوامر من جوه فولدر المشروع. أول تشغيل محتاج إنترنت ومساحة لعدة جيجا.
+
+## الطريقة السريعة
+```bash
+python setup_app.py
+pip install sentencepiece
+```
+`setup_app.py` بيفتح التطبيق وهو بيخلص، فنفذ السطر التاني في terminal تاني قبل أول سؤال عربي، أو استخدم `python setup_app.py --no-run`.
+
+## الطريقة اليدوية
+
+### 1. تثبيت المكتبات
+```bash
+pip install -r requirements.txt
+pip install sentencepiece
+```
+لو الكارت قديم (أقدم من Turing) استخدم `python setup_app.py --legacy-gpu --no-run` بدل الخطوة دي والخطوتين اللي بعدها، وبعدين ثبت `sentencepiece`.
+
+### 2. تحميل الموديلات
+```bash
+python -m deployment.download_models
+```
+بيشغل `deployment/convert_embedding_weights.py` لوحده لو PyTorch أقدم من 2.6. موديل الترجمة بيتحمل مع أول إجابة عربي.
+
+### 3. تحميل البيانات التجريبية
+```bash
+python -m deployment.download_demo_data
+```
+
+### 4. تشغيل التطبيق
+```bash
+streamlit run app.py
+```
+من الـ sidebar اضغط **Index demo medical data**، وبعدين اسأل من `evaluation/data/demo_questions.txt`. اسأل سؤال عربي مرة وأنت أونلاين عشان موديل الترجمة يتحمل.
+
+### 5. التقييم (بعد الفهرسة)
+```bash
+python -m evaluation.evaluate --collection default --mode both
+python -m evaluation.evaluate --collection default --questions evaluation/data/eval_100.json --mode generate
+```
+
+### 6. البيانات الكبيرة (مطلوبة لـ eval_fresh)
+```bash
+python -m deployment.download_large
+python -c "from pathlib import Path; from data_engineering.store import add_document; [add_document(str(p), 'large') for d in ('medical', 'large') for p in Path('demo_data', d).glob('*.txt')]"
+python -m evaluation.evaluate --collection large --questions evaluation/data/eval_fresh.json --mode generate
+```
+
+## مشاكل شائعة
+- **CUDA out of memory:** خلي `LLM_DEVICE = "cpu"` في `config.py`.
+- **No documents are indexed yet:** اتأكد من اسم الـ collection وإنك عملت الفهرسة.

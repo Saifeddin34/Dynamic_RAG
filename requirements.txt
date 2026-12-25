@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers>=5.0.0
+accelerate
+sentence-transformers
+chromadb
+rank-bm25
+pymupdf
+python-docx
+pillow
+streamlit
