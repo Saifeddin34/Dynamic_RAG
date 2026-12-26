@@ -1,0 +1,7 @@
+pymupdf
+python-docx
+pillow
+numpy
+pytesseract
+rank-bm25
+pytest
