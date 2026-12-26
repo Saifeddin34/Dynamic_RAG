@@ -23,6 +23,15 @@ MAX_DIST_GAP = 0.12                  # drop chunks clearly less similar than the
 MAX_BEST_DIST = None                 # e.g. 0.45: if even the best chunk is farther than this, answer "I don't know" without the model
 TOP_SENTENCES = 8                    # best sentences sent to the model (out of the TOP_K chunks)
 MAX_NEW_TOKENS = 250
+ROUTER_MIN_SCORE = 0.55              # intent router: similarity needed to leave the normal search
+SMALL_TALK_MIN_SCORE = 0.70          # stricter: a real question must never get just a greeting
+ROUTER_MARGIN = 0.02                 # ... and how much closer than to "a normal question"
+EXPLAIN_TOKENS = 400                 # length of an explanation of one topic
+MEMORY_METHOD = "rewrite"            # "rewrite", "concat" or "none" (compare: evaluation/eval_conversations.py)
+HISTORY_TURNS = 3                    # earlier questions used to understand a follow-up (0 = no memory)
+OVERVIEW_BLOCK_CHARS = 2500          # "explain this lecture": size of each part that is explained
+OVERVIEW_MAX_BLOCKS = 5              # more parts = more coverage, but slower
+OVERVIEW_TOKENS = 220                # length of each part's explanation
 MIN_PAGE_CHARS = 30                  # PDF pages with less text are treated as scanned
 MAX_IMAGE_SIDE = 896                 # smaller images = less GPU memory (4 GB card)
 

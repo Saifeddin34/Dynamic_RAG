@@ -1,6 +1,6 @@
 __pycache__/
 *.pyc
-data/
+/data/
 demo_data/
 evaluation/results/
 venv/
@@ -8,3 +8,6 @@ venv/
 __pycache__/
 *.pyc
 .DS_Store
+frontend/node_modules/
+.env
+.venv-old/

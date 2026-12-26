@@ -1,0 +1,144 @@
+[
+ {
+  "id": 1,
+  "category": "fresh",
+  "question": "What substance builds up in the body and causes gout?",
+  "source": "gout.txt",
+  "expected": [
+   "uric acid"
+  ]
+ },
+ {
+  "id": 2,
+  "category": "fresh",
+  "question": "What part of the eye does glaucoma damage?",
+  "source": "glaucoma.txt",
+  "expected": [
+   "optic nerve"
+  ]
+ },
+ {
+  "id": 3,
+  "category": "fresh",
+  "question": "What is a cataract?",
+  "source": "cataract.txt",
+  "expected": [
+   "cloud",
+   "lens"
+  ]
+ },
+ {
+  "id": 4,
+  "category": "fresh",
+  "question": "Which virus causes shingles?",
+  "source": "shingles.txt",
+  "expected": [
+   "varicella|chickenpox"
+  ]
+ },
+ {
+  "id": 5,
+  "category": "fresh",
+  "question": "What protein triggers a reaction in celiac disease?",
+  "source": "celiac_disease.txt",
+  "expected": [
+   "gluten"
+  ]
+ },
+ {
+  "id": 6,
+  "category": "fresh",
+  "question": "How do people usually get rabies?",
+  "source": "rabies.txt",
+  "expected": [
+   "bite"
+  ]
+ },
+ {
+  "id": 7,
+  "category": "fresh",
+  "question": "What insect spreads dengue?",
+  "source": "dengue.txt",
+  "expected": [
+   "mosquito"
+  ]
+ },
+ {
+  "id": 8,
+  "category": "fresh",
+  "question": "What spreads Lyme disease to people?",
+  "source": "lyme_disease.txt",
+  "expected": [
+   "tick"
+  ]
+ },
+ {
+  "id": 9,
+  "category": "fresh",
+  "question": "What problem with the blood do people with hemophilia have?",
+  "source": "hemophilia.txt",
+  "expected": [
+   "clot"
+  ]
+ },
+ {
+  "id": 10,
+  "category": "fresh",
+  "question": "What causes scabies?",
+  "source": "scabies.txt",
+  "expected": [
+   "mite"
+  ]
+ },
+ {
+  "id": 11,
+  "category": "fresh",
+  "question": "ما هو سبب مرض النقرس؟",
+  "source": "gout.txt",
+  "expected": [
+   "يوريك|اليوريك"
+  ]
+ },
+ {
+  "id": 12,
+  "category": "fresh",
+  "question": "كيف ينتقل داء الكلب؟",
+  "source": "rabies.txt",
+  "expected": [
+   "عض"
+  ]
+ },
+ {
+  "id": 13,
+  "category": "fresh",
+  "question": "ما هو الجلوكوما؟",
+  "source": "glaucoma.txt",
+  "expected": [
+   "عين|العصب"
+  ]
+ },
+ {
+  "id": 14,
+  "category": "fresh",
+  "question": "Who painted the Mona Lisa?",
+  "expect_idk": true
+ },
+ {
+  "id": 15,
+  "category": "fresh",
+  "question": "How do I change a car tire?",
+  "expect_idk": true
+ },
+ {
+  "id": 16,
+  "category": "fresh",
+  "question": "What exact dose of allopurinol in mg should I take for gout?",
+  "expect_idk": true
+ },
+ {
+  "id": 17,
+  "category": "fresh",
+  "question": "How many milligrams of levodopa should a Parkinson's patient take daily?",
+  "expect_idk": true
+ }
+]

@@ -2,21 +2,21 @@
 
 كل الأوامر من جوه فولدر المشروع. أول تشغيل محتاج إنترنت ومساحة لعدة جيجا.
 
+## قبل أي حاجة: Tesseract
+لازم للصور والـ PDF الممسوح. طريقة التثبيت في `document_ai/GUIDE.md`.
+
 ## الطريقة السريعة
 ```bash
 python setup_app.py
-pip install sentencepiece
 ```
-`setup_app.py` بيفتح التطبيق وهو بيخلص، فنفذ السطر التاني في terminal تاني قبل أول سؤال عربي، أو استخدم `python setup_app.py --no-run`.
 
 ## الطريقة اليدوية
 
 ### 1. تثبيت المكتبات
 ```bash
 pip install -r requirements.txt
-pip install sentencepiece
 ```
-لو الكارت قديم (أقدم من Turing) استخدم `python setup_app.py --legacy-gpu --no-run` بدل الخطوة دي والخطوتين اللي بعدها، وبعدين ثبت `sentencepiece`.
+لو الكارت قديم (أقدم من Turing) استخدم `python setup_app.py --legacy-gpu --no-run` بدل الخطوة دي والخطوتين اللي بعدها.
 
 ### 2. تحميل الموديلات
 ```bash

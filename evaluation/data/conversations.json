@@ -1,0 +1,22 @@
+[
+ [{"q": "What is asthma?", "topic": "asthma", "source": "asthma.txt"}, {"q": "What are its symptoms?", "topic": "asthma", "source": "asthma.txt"}, {"q": "And how is it treated?", "topic": "asthma", "source": "asthma.txt"}],
+ [{"q": "ما هو مرض الربو؟", "topic": "asthma", "source": "asthma.txt"}, {"q": "طب وعلاجه ايه؟", "topic": "asthma", "source": "asthma.txt"}],
+ [{"q": "What are the symptoms of migraine?", "topic": "migraine", "source": "migraine.txt"}, {"q": "What triggers it?", "topic": "migraine", "source": "migraine.txt"}, {"q": "Can it be prevented?", "topic": "migraine", "source": "migraine.txt"}],
+ [{"q": "ايه هي أعراض الصداع النصفي؟", "topic": "migraine", "source": "migraine.txt"}, {"q": "وازاي نمنعه؟", "topic": "migraine", "source": "migraine.txt"}],
+ [{"q": "What is epilepsy?", "topic": "epilepsy", "source": "epilepsy.txt"}, {"q": "How is it diagnosed?", "topic": "epilepsy", "source": "epilepsy.txt"}, {"q": "What about treatment?", "topic": "epilepsy", "source": "epilepsy.txt"}],
+ [{"q": "What causes anemia?", "topic": "anemia", "source": "anemia.txt"}, {"q": "What are the signs of it?", "topic": "anemia", "source": "anemia.txt"}],
+ [{"q": "يعني ايه انيميا؟", "topic": "anemia", "source": "anemia.txt"}, {"q": "طب أسبابها ايه؟", "topic": "anemia", "source": "anemia.txt"}],
+ [{"q": "What is a stroke?", "topic": "stroke", "source": "stroke.txt"}, {"q": "Why is preventing another one important?", "topic": "stroke", "source": "stroke.txt"}],
+ [{"q": "How does tuberculosis spread?", "topic": "tubercul", "source": "tuberculosis.txt"}, {"q": "Who is at higher risk for it?", "topic": "tubercul", "source": "tuberculosis.txt"}, {"q": "Can it be cured?", "topic": "tubercul", "source": "tuberculosis.txt"}],
+ [{"q": "What is malaria?", "topic": "malaria", "source": "malaria.txt"}, {"q": "How do people get it?", "topic": "malaria", "source": "malaria.txt"}],
+ [{"q": "How can you get hepatitis B?", "topic": "hepatitis b", "source": "hepatitis_b.txt"}, {"q": "Is there a vaccine for it?", "topic": "hepatitis b", "source": "hepatitis_b.txt"}],
+ [{"q": "ما هو التهاب الكبد سي؟", "topic": "hepatitis c", "source": "hepatitis_c.txt"}, {"q": "وهل له علاج؟", "topic": "hepatitis c", "source": "hepatitis_c.txt"}],
+ [{"q": "What is high blood pressure?", "topic": "blood pressure", "source": "high_blood_pressure.txt"}, {"q": "How can I lower it?", "topic": "blood pressure", "source": "high_blood_pressure.txt"}],
+ [{"q": "What is pneumonia?", "topic": "pneumonia", "source": "pneumonia.txt"}, {"q": "Who is more likely to get it?", "topic": "pneumonia", "source": "pneumonia.txt"}],
+ [{"q": "What is asthma?", "topic": "asthma", "source": "asthma.txt"}, {"q": "What is a heart attack?", "topic": "heart attack", "source": "heart_attack.txt"}, {"q": "What are its warning signs?", "topic": "heart attack", "source": "heart_attack.txt"}],
+ [{"q": "What are the symptoms of migraine?", "topic": "migraine", "source": "migraine.txt"}, {"q": "What is sleep apnea?", "topic": "apnea", "source": "sleep_apnea.txt"}, {"q": "How is it treated?", "topic": "apnea", "source": "sleep_apnea.txt"}],
+ [{"q": "ايه أعراض الربو؟", "topic": "asthma", "source": "asthma.txt"}, {"q": "ما هو الصرع؟", "topic": "epilepsy", "source": "epilepsy.txt"}, {"q": "وعلاجه ايه؟", "topic": "epilepsy", "source": "epilepsy.txt"}],
+ [{"q": "What is a food allergy?", "topic": "allerg", "source": "food_allergy.txt"}, {"q": "What should someone who has it carry?", "topic": "allerg", "source": "food_allergy.txt"}],
+ [{"q": "What is cholesterol?", "topic": "cholesterol", "source": "cholesterol.txt"}, {"q": "thanks a lot"}, {"q": "How can I lower it?", "topic": "cholesterol", "source": "cholesterol.txt"}],
+ [{"q": "What is colorectal cancer?", "topic": "colorectal", "source": "colorectal_cancer.txt"}, {"q": "What are its symptoms?", "topic": "colorectal", "source": "colorectal_cancer.txt"}, {"q": "Who is at risk?", "topic": "colorectal", "source": "colorectal_cancer.txt"}, {"q": "How is it diagnosed?", "topic": "colorectal", "source": "colorectal_cancer.txt"}, {"q": "And the treatment?", "topic": "colorectal", "source": "colorectal_cancer.txt"}]
+]

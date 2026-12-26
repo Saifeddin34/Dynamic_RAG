@@ -5,6 +5,9 @@ accelerate
 sentence-transformers
 chromadb
 rank-bm25
+numpy
+pytesseract
+sentencepiece
 pymupdf
 python-docx
 pillow

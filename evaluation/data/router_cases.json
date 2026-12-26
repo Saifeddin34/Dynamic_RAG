@@ -1,0 +1,16 @@
+[
+ ["هاي، ازيك؟", ["greet", "how"]],
+ ["متشكر اوي على المساعدة", ["thanks"]],
+ ["ممكن تعرفني بنفسك", ["who"]],
+ ["ممكن تفهمني المحاضرة دي من الأول", ["overview"]],
+ ["انا ماحضرتش، قولي الدكتور كان بيتكلم في ايه في الملف", ["overview"]],
+ ["can you go over the slides with me?", ["overview"]],
+ ["عايز افهم الجزء الخاص بمرض السكر", ["explain"]],
+ ["how does the immune system fight viruses?", ["explain", "question"]],
+ ["ما أسباب الصداع النصفي؟", ["question"]],
+ ["What are the warning signs of a stroke?", ["question"]],
+ ["hello, what are the symptoms of flu?", ["question"]],
+ ["طب وازاي بنتجنبه؟", ["followup"]],
+ ["is it contagious?", ["followup", "question"]],
+ ["لسه مش واضحة، قولها بطريقة اسهل", ["more"]]
+]

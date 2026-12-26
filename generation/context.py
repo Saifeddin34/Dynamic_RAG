@@ -1,5 +1,6 @@
 """Prepare the search query, rerank, and choose the context."""
 import re
+from functools import lru_cache
 import config
 from retrieval.search import hybrid_search
 from retrieval.rerank import rerank_scores
@@ -9,6 +10,7 @@ from generation.postprocess import fix_hepatitis
 ARABIC = re.compile(r"[\u0600-\u06FF]")
 
 
+@lru_cache(maxsize=256)          # earlier questions are translated again on every turn
 def _search_query(question):
     """Search in English: translate Arabic questions (the answer still uses the original)."""
     if not ARABIC.search(question):
@@ -27,11 +29,11 @@ def retrieve(question, collection, top_k=None):
     return sorted(hits, key=lambda h: -h["rerank_score"])
 
 
-def assemble(ranked):
-    """One dominant paragraph is sent alone; otherwise whole sub-topic sections."""
+def assemble(ranked, full=False):
+    """One dominant paragraph is sent alone; otherwise (or if full) whole sub-topic sections."""
     top = ranked[0]
     second = ranked[1]["rerank_score"] if len(ranked) > 1 else 0.0
-    if top["rerank_score"] >= config.DOMINANT_SCORE and top["rerank_score"] - second >= config.DOMINANT_GAP:
+    if not full and top["rerank_score"] >= config.DOMINANT_SCORE and top["rerank_score"] - second >= config.DOMINANT_GAP:
         return [dict(top)]
     chosen, seen = [], set()
     for h in ranked:

@@ -38,8 +38,6 @@ def add_document(path, collection):
     """Index one file. Re-uploading the same filename replaces the old version."""
     col = get_collection(collection)
     name = Path(path).name
-    col.delete(where={"source": name})
-
     ids, docs, metas = [], [], []
     for p in load_document(path):
         for i, c in enumerate(build_3tier_chunks(p["text"])):
@@ -50,7 +48,9 @@ def add_document(path, collection):
                           "sub_id": f"{name}-p{p['page']}-s{c['sub']}"})
     if not docs:
         return 0
-    col.add(ids=ids, documents=docs, embeddings=embed(docs), metadatas=metas)
+    vectors = embed(docs)
+    col.delete(where={"source": name})
+    col.add(ids=ids, documents=docs, embeddings=vectors, metadatas=metas)
     return len(docs)
 
 

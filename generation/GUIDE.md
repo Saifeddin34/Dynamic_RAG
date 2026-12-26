@@ -2,7 +2,8 @@
 
 إجابة موثقة ومقارنة الموديلات.
 
-- **الملفات:** `answer.py`، `llm.py`، `postprocess.py`، `focus.py`، `translate.py`، `smalltalk.py`
+- **الملفات:** `answer.py`، `llm.py`، `postprocess.py`، `focus.py`، `translate.py`، `smalltalk.py`، `context.py`، `overview.py`، `router.py`
+- **فهم القصد:** `router.py` بيقرر: رد مباشر، ولا الملف كله، ولا أقسام كاملة، ولا أحسن فقرة. الفحص: `python -m evaluation.check_router`
 - **المدخل:** السؤال والفقرات
 - **المخرج:** إجابة باستشهادات
 

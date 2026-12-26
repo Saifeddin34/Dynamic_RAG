@@ -60,6 +60,8 @@ for s in list_sources(collection):
 def chat_page():
     if "history" not in st.session_state:
         st.session_state.history = []
+    if st.sidebar.button("Clear conversation"):
+        st.session_state.history = []
 
     last = len(st.session_state.history) - 1
     for idx, (role, text, hits) in enumerate(st.session_state.history):
@@ -72,12 +74,13 @@ def chat_page():
                         st.caption(h["text"][:600])
 
     if q := st.chat_input("Ask about your documents"):
+        earlier = [t for role, t, _ in st.session_state.history if role == "user"]
         st.session_state.history.append(("user", q, None))
         with st.chat_message("user"):
             st.write(q)
         with st.chat_message("assistant"):
             with st.spinner("Thinking ..."):
-                a, hits = answer(q, collection, mode=mode)
+                a, hits = answer(q, collection, mode=mode, history=earlier)
             st.write(a)
         st.session_state.history.append(("assistant", a, hits))
         st.rerun()
