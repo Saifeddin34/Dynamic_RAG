@@ -1,0 +1,169 @@
+text_lang,condition,variant,ocr_langs,cer,wer
+eng,clean,raw,eng,0.0,0.0
+eng,clean,raw,auto,0.0,0.0
+eng,clean,upscale,eng,0.0,0.0
+eng,clean,upscale,auto,0.0,0.0
+eng,clean,contrast,eng,0.0,0.0
+eng,clean,contrast,auto,0.0,0.0
+eng,clean,deskew,eng,0.0,0.0
+eng,clean,deskew,auto,0.0,0.0
+eng,clean,denoise,eng,0.0,0.0
+eng,clean,denoise,auto,0.0,0.0
+eng,clean,all,eng,0.0,0.0
+eng,clean,all,auto,0.0,0.0
+eng,skewed 4 deg,raw,eng,0.0,0.0
+eng,skewed 4 deg,raw,auto,0.0,0.0
+eng,skewed 4 deg,upscale,eng,0.0,0.0
+eng,skewed 4 deg,upscale,auto,0.0,0.0
+eng,skewed 4 deg,contrast,eng,0.0,0.0
+eng,skewed 4 deg,contrast,auto,0.0,0.0
+eng,skewed 4 deg,deskew,eng,0.0,0.0
+eng,skewed 4 deg,deskew,auto,0.0,0.0
+eng,skewed 4 deg,denoise,eng,0.0,0.0
+eng,skewed 4 deg,denoise,auto,0.0,0.0
+eng,skewed 4 deg,all,eng,0.0,0.0
+eng,skewed 4 deg,all,auto,0.0,0.0
+eng,skewed 8 deg,raw,eng,0.0777,0.3208
+eng,skewed 8 deg,raw,auto,0.0777,0.3208
+eng,skewed 8 deg,upscale,eng,0.0608,0.283
+eng,skewed 8 deg,upscale,auto,0.0608,0.283
+eng,skewed 8 deg,contrast,eng,0.0777,0.3208
+eng,skewed 8 deg,contrast,auto,0.0777,0.3208
+eng,skewed 8 deg,deskew,eng,0.0,0.0
+eng,skewed 8 deg,deskew,auto,0.0,0.0
+eng,skewed 8 deg,denoise,eng,0.0777,0.3208
+eng,skewed 8 deg,denoise,auto,0.0777,0.3208
+eng,skewed 8 deg,all,eng,0.0,0.0
+eng,skewed 8 deg,all,auto,0.0,0.0
+eng,low contrast,raw,eng,0.0,0.0
+eng,low contrast,raw,auto,0.0,0.0
+eng,low contrast,upscale,eng,0.0,0.0
+eng,low contrast,upscale,auto,0.0,0.0
+eng,low contrast,contrast,eng,0.0,0.0
+eng,low contrast,contrast,auto,0.0,0.0
+eng,low contrast,deskew,eng,0.0,0.0
+eng,low contrast,deskew,auto,0.0,0.0
+eng,low contrast,denoise,eng,0.0,0.0
+eng,low contrast,denoise,auto,0.0,0.0
+eng,low contrast,all,eng,0.0,0.0
+eng,low contrast,all,auto,0.0,0.0
+eng,low resolution,raw,eng,0.0034,0.0189
+eng,low resolution,raw,auto,0.0034,0.0189
+eng,low resolution,upscale,eng,0.0,0.0
+eng,low resolution,upscale,auto,0.0,0.0
+eng,low resolution,contrast,eng,0.0034,0.0189
+eng,low resolution,contrast,auto,0.0034,0.0189
+eng,low resolution,deskew,eng,0.0034,0.0189
+eng,low resolution,deskew,auto,0.0034,0.0189
+eng,low resolution,denoise,eng,0.0034,0.0189
+eng,low resolution,denoise,auto,0.0034,0.0189
+eng,low resolution,all,eng,0.0,0.0
+eng,low resolution,all,auto,0.0,0.0
+eng,blurred,raw,eng,0.0,0.0
+eng,blurred,raw,auto,0.0,0.0
+eng,blurred,upscale,eng,0.0,0.0
+eng,blurred,upscale,auto,0.0,0.0
+eng,blurred,contrast,eng,0.0,0.0
+eng,blurred,contrast,auto,0.0,0.0
+eng,blurred,deskew,eng,0.0,0.0
+eng,blurred,deskew,auto,0.0,0.0
+eng,blurred,denoise,eng,0.0,0.0
+eng,blurred,denoise,auto,0.0,0.0
+eng,blurred,all,eng,0.0,0.0
+eng,blurred,all,auto,0.0,0.0
+eng,salt-pepper noise,raw,eng,0.0236,0.1887
+eng,salt-pepper noise,raw,auto,0.0338,0.2075
+eng,salt-pepper noise,upscale,eng,0.0338,0.1132
+eng,salt-pepper noise,upscale,auto,0.0338,0.1132
+eng,salt-pepper noise,contrast,eng,0.0236,0.1887
+eng,salt-pepper noise,contrast,auto,0.0338,0.2075
+eng,salt-pepper noise,deskew,eng,0.0236,0.1887
+eng,salt-pepper noise,deskew,auto,0.0338,0.2075
+eng,salt-pepper noise,denoise,eng,0.0,0.0
+eng,salt-pepper noise,denoise,auto,0.0,0.0
+eng,salt-pepper noise,all,eng,0.0,0.0
+eng,salt-pepper noise,all,auto,0.0,0.0
+ara,clean,raw,ara,0.0,0.0
+ara,clean,raw,auto,0.0,0.0
+ara,clean,upscale,ara,0.0,0.0
+ara,clean,upscale,auto,0.0,0.0
+ara,clean,contrast,ara,0.0,0.0
+ara,clean,contrast,auto,0.0,0.0
+ara,clean,deskew,ara,0.0,0.0
+ara,clean,deskew,auto,0.0,0.0
+ara,clean,denoise,ara,0.0,0.0
+ara,clean,denoise,auto,0.0,0.0
+ara,clean,all,ara,0.0,0.0
+ara,clean,all,auto,0.0,0.0
+ara,skewed 4 deg,raw,ara,0.0077,0.0435
+ara,skewed 4 deg,raw,auto,0.0232,0.0652
+ara,skewed 4 deg,upscale,ara,0.0116,0.0652
+ara,skewed 4 deg,upscale,auto,0.027,0.087
+ara,skewed 4 deg,contrast,ara,0.0077,0.0435
+ara,skewed 4 deg,contrast,auto,0.0232,0.0652
+ara,skewed 4 deg,deskew,ara,0.0,0.0
+ara,skewed 4 deg,deskew,auto,0.0,0.0
+ara,skewed 4 deg,denoise,ara,0.0077,0.0435
+ara,skewed 4 deg,denoise,auto,0.0232,0.0652
+ara,skewed 4 deg,all,ara,0.0,0.0
+ara,skewed 4 deg,all,auto,0.0,0.0
+ara,skewed 8 deg,raw,ara,0.861,0.8696
+ara,skewed 8 deg,raw,auto,0.8803,0.8913
+ara,skewed 8 deg,upscale,ara,0.1313,0.3261
+ara,skewed 8 deg,upscale,auto,0.2085,0.3478
+ara,skewed 8 deg,contrast,ara,0.556,0.6304
+ara,skewed 8 deg,contrast,auto,0.5714,0.6304
+ara,skewed 8 deg,deskew,ara,0.0,0.0
+ara,skewed 8 deg,deskew,auto,0.0,0.0
+ara,skewed 8 deg,denoise,ara,0.861,0.8696
+ara,skewed 8 deg,denoise,auto,0.8803,0.8913
+ara,skewed 8 deg,all,ara,0.0,0.0
+ara,skewed 8 deg,all,auto,0.0,0.0
+ara,low contrast,raw,ara,0.0502,0.1087
+ara,low contrast,raw,auto,0.0927,0.1304
+ara,low contrast,upscale,ara,0.1236,0.2609
+ara,low contrast,upscale,auto,0.1931,0.3043
+ara,low contrast,contrast,ara,0.0,0.0
+ara,low contrast,contrast,auto,0.0,0.0
+ara,low contrast,deskew,ara,0.0502,0.1087
+ara,low contrast,deskew,auto,0.0927,0.1304
+ara,low contrast,denoise,ara,0.0502,0.1087
+ara,low contrast,denoise,auto,0.0927,0.1304
+ara,low contrast,all,ara,0.0,0.0
+ara,low contrast,all,auto,0.0,0.0
+ara,low resolution,raw,ara,0.0,0.0
+ara,low resolution,raw,auto,0.0,0.0
+ara,low resolution,upscale,ara,0.0,0.0
+ara,low resolution,upscale,auto,0.0,0.0
+ara,low resolution,contrast,ara,0.0,0.0
+ara,low resolution,contrast,auto,0.0,0.0
+ara,low resolution,deskew,ara,0.0,0.0
+ara,low resolution,deskew,auto,0.0,0.0
+ara,low resolution,denoise,ara,0.0,0.0
+ara,low resolution,denoise,auto,0.0,0.0
+ara,low resolution,all,ara,0.0,0.0
+ara,low resolution,all,auto,0.0,0.0
+ara,blurred,raw,ara,0.0,0.0
+ara,blurred,raw,auto,0.0,0.0
+ara,blurred,upscale,ara,0.0,0.0
+ara,blurred,upscale,auto,0.0,0.0
+ara,blurred,contrast,ara,0.0,0.0
+ara,blurred,contrast,auto,0.0,0.0
+ara,blurred,deskew,ara,0.0,0.0
+ara,blurred,deskew,auto,0.0,0.0
+ara,blurred,denoise,ara,0.0,0.0
+ara,blurred,denoise,auto,0.0,0.0
+ara,blurred,all,ara,0.0,0.0
+ara,blurred,all,auto,0.0,0.0
+ara,salt-pepper noise,raw,ara,0.0232,0.1304
+ara,salt-pepper noise,raw,auto,0.0965,0.2174
+ara,salt-pepper noise,upscale,ara,0.0579,0.2609
+ara,salt-pepper noise,upscale,auto,0.1583,0.3261
+ara,salt-pepper noise,contrast,ara,0.0232,0.1304
+ara,salt-pepper noise,contrast,auto,0.0965,0.2174
+ara,salt-pepper noise,deskew,ara,0.0232,0.1304
+ara,salt-pepper noise,deskew,auto,0.0965,0.2174
+ara,salt-pepper noise,denoise,ara,0.0,0.0
+ara,salt-pepper noise,denoise,auto,0.0,0.0
+ara,salt-pepper noise,all,ara,0.0,0.0
+ara,salt-pepper noise,all,auto,0.0,0.0
